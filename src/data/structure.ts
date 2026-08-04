@@ -14,7 +14,8 @@ export const structureAreas = [
 ];
 
 export const structurePhotos: StructurePhoto[] = [
-  { src: '/images/clinica/placeholder-1.svg', alt: 'Recepção da clínica Synergyc', area: 'Recepção' },
-  { src: '/images/clinica/placeholder-2.svg', alt: 'Sala de Pilates da Synergyc', area: 'Sala de Pilates' },
-  { src: '/images/clinica/placeholder-3.svg', alt: 'Consultório de fisioterapia', area: 'Consultórios' },
+  { src: '/images/clinica/pilates.jpg', alt: 'Estúdio de Pilates com aparelhos MetaLife na Synergyc', area: 'Sala de Pilates' },
+  { src: '/images/clinica/atendimento.jpg', alt: 'Sala de atendimento e maca de fisioterapia na Synergyc', area: 'Sala de Atendimento' },
+  { src: '/images/clinica/consultorio.jpg', alt: 'Consultório de fisioterapia da Synergyc', area: 'Consultório' },
+  { src: '/images/clinica/home.jpg', alt: 'Ambiente de Pilates e reabilitação da Synergyc', area: 'Estúdio' },
 ];

@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { Section, SectionTitle } from '@/components/Section';
 import CtaWhatsApp from '@/components/CtaWhatsApp';
-import ImagePlaceholder from '@/components/ImagePlaceholder';
 import { team } from '@/data/team';
 
 export const metadata: Metadata = {
@@ -19,7 +18,9 @@ export default function EquipePage() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {team.map((p) => (
             <article key={p.slug} className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
-              <ImagePlaceholder label={`Foto de ${p.name}`} className="aspect-square rounded-none" />
+              <div className="aspect-[3/4] w-full overflow-hidden bg-smoke">
+                <img src={p.photo} alt={`${p.name} — fisioterapeuta da Synergyc`} className="h-full w-full object-cover object-top" />
+              </div>
               <div className="p-6">
                 <h3 className="font-semibold text-ink">{p.name}</h3>
                 <p className="mt-1 text-xs font-medium text-brand-500">{p.specialties.join(' · ')}</p>

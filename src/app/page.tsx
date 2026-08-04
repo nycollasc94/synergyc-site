@@ -44,7 +44,9 @@ export default function HomePage() {
               </a>
             </div>
           </div>
-          <ImagePlaceholder label="Foto principal da clínica (public/images/clinica/hero.jpg)" className="aspect-[4/3] w-full shadow-xl shadow-brand-100" />
+          <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl shadow-xl shadow-brand-100">
+            <img src="/images/clinica/home.jpg" alt="Estúdio de Pilates da Synergyc Fisioterapia e Pilates no Guarujá" className="h-full w-full object-cover" />
+          </div>
         </div>
       </section>
 

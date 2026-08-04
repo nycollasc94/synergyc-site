@@ -26,10 +26,13 @@ export default function EstruturaPage() {
         </div>
       </Section>
       <Section className="bg-smoke">
-        <SectionTitle eyebrow="Galeria" title="Conheça nossos espaços" subtitle="Substitua os espaços abaixo por fotografias reais da clínica (pasta public/images/clinica)." />
+        <SectionTitle eyebrow="Galeria" title="Conheça nossos espaços" subtitle="Espaços reais da nossa clínica no Guarujá." />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {structurePhotos.map((p) => (
-            <ImagePlaceholder key={p.src} label={p.area} className="aspect-[4/3]" />
+            <figure key={p.src} className="group overflow-hidden rounded-2xl shadow-sm">
+              <img src={p.src} alt={p.alt} className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+              <figcaption className="bg-white px-4 py-3 text-sm font-medium text-ink">{p.area}</figcaption>
+            </figure>
           ))}
         </div>
         <div className="mt-12 text-center"><CtaWhatsApp label="Venha nos conhecer" /></div>

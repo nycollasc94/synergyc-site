@@ -23,7 +23,7 @@ export default function SobrePage() {
               <p>Nossa equipe multiprofissional trabalha de forma integrada, em uma estrutura moderna, confortável e acessível — porque o ambiente também faz parte do tratamento.</p>
             </div>
           </div>
-          <ImagePlaceholder label="Foto da equipe / fachada (public/images/clinica/sobre.jpg)" className="aspect-[4/3]" />
+          <div className="aspect-[4/3] overflow-hidden rounded-2xl shadow-lg shadow-brand-100"><img src="/images/clinica/consultorio.jpg" alt="Consultório da Synergyc Fisioterapia e Pilates" className="h-full w-full object-cover" /></div>
         </div>
       </Section>
       <Section className="bg-smoke">
